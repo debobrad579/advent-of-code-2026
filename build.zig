@@ -8,7 +8,7 @@ pub fn build(b: *std.Build) void {
         const exe = b.addExecutable(.{
             .name = "1",
             .root_module = b.createModule(.{
-                .root_source_file = b.path("1/main.zig"),
+                .root_source_file = b.path("day-1/main.zig"),
                 .target = target,
                 .optimize = optimize,
             }),

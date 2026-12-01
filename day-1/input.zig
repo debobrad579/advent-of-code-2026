@@ -1,4 +1,4 @@
-pub const example = [_]i32{
+pub const example = [_]u32{
     57,
     57,
     55,
@@ -22,7 +22,7 @@ pub const example = [_]i32{
     76,
 };
 
-pub const input = [_]i32{
+pub const input = [_]u32{
     100,
     644,
     381,
