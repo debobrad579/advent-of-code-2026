@@ -1,0 +1,14 @@
+pub fn solution(program: []const u8) usize {
+    const pattern = "roygbv";
+
+    var count: usize = 0;
+
+    for (program) |instruction| {
+        while (instruction != pattern[count % pattern.len]) {
+            count += 1;
+        }
+        count += 1;
+    }
+
+    return count;
+}
