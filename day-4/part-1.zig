@@ -1,6 +1,6 @@
 const std = @import("std");
 
-pub fn solution(barcodes: []const u8) !usize {
+pub fn solution(barcodes: []const u8) usize {
     var sum: usize = 0;
 
     var lines = std.mem.splitScalar(u8, barcodes, '\n');
