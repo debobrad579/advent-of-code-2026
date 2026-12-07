@@ -37,7 +37,7 @@ fn findDistanceToEdge(lights: *const std.AutoHashMap(u32, [4]u32), id: u32) !u32
 
     while (queue.items.len != 0) {
         const current = queue.orderedRemove(0);
-        const connections = lights.get(current.id) orelse unreachable;
+        const connections = lights.get(current.id).?;
 
         if (connections[0] == 0 or connections[1] == 0 or
             connections[2] == 0 or connections[3] == 0)
